@@ -1,3 +1,12 @@
+nordic (2.2.0+git20260723-2) focal; urgency=medium
+
+  [ Joseph Moon ]
+  * fedora: add generated Makefile with DESTDIR-aware install targets
+  * fedora: add generated RPM spec and COPR build entry point
+  * fedora: build with Packit (PR checks, unstable on push, testing on release)
+
+ -- Regolith Linux <regolith.linux@gmail.com>  Wed, 30 Dec 2026 08:40:24 -0800
+
 nordic (2.2.0+git20260723-1) focal; urgency=medium
 
   [ rego-port-bot ]
